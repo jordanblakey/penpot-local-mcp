@@ -1,0 +1,7 @@
+﻿backups/
+*.dump
+*.tar.gz
+*.lnk
+.last_state
+.last_db_state
+.last_assets_state
